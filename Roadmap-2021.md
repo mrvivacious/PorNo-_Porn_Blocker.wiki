@@ -12,7 +12,7 @@ Jan - May
 Finish the README   
 
 BONUS:  
-Clean up the repository     
+√ Clean up the repository     
 Clean up the codebase :P 
 
 ## Phase 2:
